@@ -1,0 +1,17 @@
+Everyone seems to mix up The United States of America (shortened to America from now, sorry Latam people) with GTA. It makes sense, afterall the only things that people see of America are the insane headlines. And as a large, important country, those headlines are only the craziest of the craziest that we would see anyways. In GTAmerica everyone owns a gun and just shoots each other all the time; everyone makes one million dollars a year, mostly from war; everyone is fat; there is no school system. GTAmerica, like all myths, contains some truth. America is a violent, fucked up country. But, like all myths, its an extreme.
+
+Some of this comes from experiences of America in foreign places. I understand a lot of the frustration and hatred at my country. We funded evil landlord organizations in Kerala just to stop communists. Vietnam calls it the aggressor’s war, not ‘Nam. We build America corners in Georgia (the country not the state) during USAID missions to spread the word of the American gospel. American culture is dominant, and America’s foreign policy is derided. It frustrates me that people can look at America and see only GTA, or only oppressors. It makes achievements of real Americans like John Brown (or Pete Seeger), MLK, or Shirley Chisholm, among others seem insignificant.
+
+There was one moment in particular that was especially frustrating. Early in the semester there was a club fair on campus. The fair had a stage where some of the clubs would perform. The hip hop club preformed; It was a stage full of kids with attempts at black hairstyles attempting black music. It was gross. If it were a real hip hop club then they would know the fifth element of hip hop is knowledge. Knowledge of the roots of the music, dance, and what it all means. Often, people only digest the sugary part of American culture and never encounter the bitterness that made it (then call us fat). And this isn’t unique to foreigners either, unfortunately. House music has been colonized by frat-esque dudes who drink beer and wear baseball hats. People are always surprised to learn that house music comes from queer people in Chicago during the height of the Aids pandemic – even people whose favorite album is renaissance. I’m not convinced that removing art from its historical context makes it worse, but I’m starting to believe that.
+
+I don’t like foreigners making the same mistake that Americans often make of their own country; forgetting everything that makes American. Because at the end of the day I do not believe that it is war that makes the US, and it’s not the Avengers. And frankly neither is it the people. Being American is exceptional. When we fight wars abroad, we lose our exceptionalism. When we vote against trans people like Colorado’s recent measures, we are unamerican. We are American when we take all the chaos and deep paradoxes of our country and create something revolutionary. Hip Hop was revolutionary. It’s not like I am a direct descendent of Hip Hop, we are both born in the same tradition. So let me be clear, what I hate about people not thinking America is great, is people thinking that America is not revolutionary.
+
+PS.
+
+“He captured Harper's Ferry with his nineteen men so true
+
+He frightened old Virginia till she trembled through and through
+
+They hung him for a traitor, themselves the traitor crew”
+
+John Brown was a real as fuck American, not Virginia.
